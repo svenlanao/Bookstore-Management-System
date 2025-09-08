@@ -1,0 +1,16 @@
+Voraussetzungen für die Ausführung:
+
+-Python-Version: 3.11.9 
+-Pip-Version: 24.1
+
+Schritte zur Ausführung:
+
+-Für Windows
++Navigiere zum Projektverzeichnis
++Installiere die Abhängigkeiten: pip install -r requirements.txt (\projekt)
++Starte die Anwendung: python run.py (\projekt\app)
+
+-Für MacOS
++Navigiere zum Projektverzeichnis
++Installiere die Abhängigkeiten: pip install -r requirements.txt (\projekt)
++Starte die Anwendung: python3 run.py (\projekt\app)
